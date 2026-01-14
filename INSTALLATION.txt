@@ -1,0 +1,9 @@
+HOW TO INSTALL
+
+Go to your Hytale installation. (AppData\Roaming\Hytale)
+Go to "UserData", then "Mods".
+Drag the mod folder "Comrade Kris.Timers-B-Gone!" into your "Mods" folder. (You don't need this text file in there.)
+Open Hytale, right click on your world, click to enable mod.
+Enter your world, and enjoy!
+
+<3    -C. Kris

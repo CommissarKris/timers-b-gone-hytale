@@ -1,0 +1,20 @@
+{
+  "Group": "Comrade Kris",
+  "Name": "Timers-B-Gone!",
+  "Version": "1.0.0",
+  "Description": "Hate timers? I do! So with a quick splash of Timers-B-Gone, you too can enjoy crafting things quickly!",
+  "Authors": [
+    {
+      "Name": "ComradeKris",
+      "Email": "",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
